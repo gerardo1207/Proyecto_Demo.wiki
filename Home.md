@@ -1,4 +1,5 @@
-Indice Introducción
+Indice 
+Introducción
      1. planteamiento del problema
     Objetivos
     Diseños
